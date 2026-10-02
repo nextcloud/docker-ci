@@ -321,12 +321,38 @@ do
   # Copy JS and JSON
   cp /app/default/l10n/*.js /app/default/l10n/*.json l10n
 
+  # Languages the repository maintains itself: one code per line in .tx/keep-languages,
+  # every line that is not a plain language code (comment, empty line, path) is skipped
+  KEEP_LANGUAGES=''
+  if [ -f '.tx/keep-languages' ]; then
+    KEEP_LANGUAGES=$(grep -E '^[A-Za-z0-9_@]+$' .tx/keep-languages || true)
+  fi
+
+  # They are taken from git again. A language without a file in git ends up
+  # without one on purpose, the repository is its only source
+  for language in $KEEP_LANGUAGES
+  do
+    for extension in js json
+    do
+      rm -f "l10n/$language.$extension"
+      git checkout HEAD -- "l10n/$language.$extension" 2> /dev/null || true
+    done
+  done
+
   # create git commit and push it
   git add --force l10n/*.js l10n/*.json
 
   # for ExApps, we need to include .po translation files as well
   if [ "$IS_EX_APP" = "true" ]; then
     cp /app/default/translationfiles/*.po translationfiles
+
+    # Kept languages take their .po files from git again as well
+    for language in $KEEP_LANGUAGES
+    do
+      rm -f "translationfiles/$language/"*.po
+      git checkout HEAD -- "translationfiles/$language/*.po" 2> /dev/null || true
+    done
+
     git add --force translationfiles/*.po
   fi
 
