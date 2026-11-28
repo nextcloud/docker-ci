@@ -60,6 +60,15 @@ if ! [[ "$CHANGED_LINES" = "0" ]]; then
 	exit 1
 fi
 
+# A Vue file that the patterns can't read stops the run instead of losing its strings, and leaves no generated files behind
+if OUTPUT=$(php -d pcre.jit=0 -d pcre.backtrack_limit=1 ../src/translationtool.php create-pot-files 2>&1) \
+	|| [[ "$OUTPUT" != *'Could not read the translations of'* ]] \
+	|| compgen -G 'special*FakeDummyForL10nScript.*' > /dev/null; then
+	echo 'A failing pattern did not stop the run or left generated files behind'
+	echo "$OUTPUT" | tail -n 5
+	exit 1
+fi
+
 # Batched extraction must give the pot file of one xgettext call per file
 TOOL="$PWD/../src/translationtool.php"
 APPS=$(mktemp -d)

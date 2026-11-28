@@ -24,7 +24,7 @@ t('test', 'Lint string at the start of a line...')
 	<p>{{ t('test', 'Lint template string with a hint for itself') }} <!-- TRANSLATORS Lint hint that also reaches the next line --></p>
 	<p>{{ t('test', 'Lint template string that gets the hint of the line above') }}</p>
 	<p>{{ t('test', 'Lint template string used twice') }}</p>
-	<p>{{ t('test', 'Lint template string between') }} <!-- TRANSLATORS Lint hint that stays on its line --></p>
+	<p>{{ t('test', 'Lint template string between') }} <!-- TRANSLATORS Lint hint that also reaches the equal string below --></p>
 	<p>{{ t('test', 'Lint template string used twice') }}</p>
 	<p>{{ t('test', 'Lint template string before one with its own hint') }} <!-- TRANSLATORS Lint hint for the first of two lines --></p>
 	<p>{{ t('test', 'Lint template string with its own hint') }} <!-- TRANSLATORS Lint hint for the second of two lines --></p>
@@ -37,6 +37,14 @@ t('test', 'Lint template call at the start of a line with a hint') }} <!-- TRANS
 t('test', 'Lint template attribute at the start of a line')" />
 
 	<!-- translators: Lint misspelled hint before a call on its line --> <p>{{ t('test', 'Lint template string after a hint on its line') }}</p>
+	<p>{{ t('test', 'Lint first of two around a misspelled hint') }} <!-- translators: Lint lowercase hint between two strings --> {{ t('test', "Lint second of two after a misspelled hint") }}</p>
+	<p>{{ t('test', 'Lint first of two around a hint') }} <!-- TRANSLATORS Lint hint between two strings --> {{ t('test', "Lint second of two after a hint") }}</p>
+
+	<span :title="
+t('test', 'Lint call at the start of a line')" :alt="t('test', 'Lint call after one at the start of a line')" /> <!-- translators: Lint misspelled hint after two calls -->
+
+	<span :title="
+t("test", "Lint call in double quotes at the start of a line")" :alt="t('test', 'Lint call after one in double quotes at the start of a line')" /> <!-- translators: Lint misspelled hint after two calls in other quotes -->
 </template>
 
 <script>
