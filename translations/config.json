@@ -10,6 +10,7 @@
 			"name": "app",
 			"arguments": [
 				"nextcloud spreed",
+				"nextcloud absence",
 				"nextcloud activity",
 				"nextcloud announcementcenter",
 				"nextcloud approval",
