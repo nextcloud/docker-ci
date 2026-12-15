@@ -56,7 +56,7 @@ RUN \
     git clone https://invent.kde.org/packaging/craftmaster.git \
     ;
 
-ADD craftmaster-cache.ini /root/craftmaster.ini
+ADD craftmaster-35.0-cache.ini /root/craftmaster.ini
 
 # Install binary dependencies
 RUN \
