@@ -45,8 +45,8 @@ RUN dnf update -y && \
         wget \
         fuse3 \
         fuse3-devel \
-        inkscape \
-        file
+        file && \
+    alternatives --install /usr/bin/python3 python3 /usr/bin/python3.11 1
 
 ###########################################################################
 
