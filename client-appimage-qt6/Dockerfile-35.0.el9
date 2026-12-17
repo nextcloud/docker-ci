@@ -1,4 +1,4 @@
-FROM almalinux:9.8
+FROM almalinux:9.9
 
 MAINTAINER Desktop Team <desktop@nextcloud.com>
 
