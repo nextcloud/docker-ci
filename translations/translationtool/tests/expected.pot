@@ -666,7 +666,7 @@ msgstr ""
 msgid "Lint template string..."
 msgstr ""
 
-#. TRANSLATORS src/lint.vue:9
+#. TRANSLATORS src/lint.vue:10
 #: specialVueFakeDummyForL10nScript.js:46
 msgid "Lint string at the start of a line..."
 msgstr ""
@@ -687,12 +687,13 @@ msgid "Lint headline in a template"
 msgstr ""
 
 #. TRANSLATORS src/lint.vue:17
+#. TRANSLATORS src/lint.vue:19
 #: specialVueFakeDummyForL10nScript.js:54
 #: specialVueFakeDummyForL10nScript.js:56
 msgid "Lint repeated template string"
 msgstr ""
 
-#. TRANSLATORS Lint template hint on the line of the string </p> (src/lint.vue:20)
+#. TRANSLATORS Lint template hint on the line of the string (src/lint.vue:20)
 #: specialVueFakeDummyForL10nScript.js:58
 msgid "Lint template string with a hint on its line"
 msgstr ""
@@ -702,48 +703,49 @@ msgstr ""
 msgid "Lint template string after a blank line"
 msgstr ""
 
-#. TRANSLATORS Lint hint that also reaches the next line </p> (src/lint.vue:24)
+#. TRANSLATORS Lint hint that also reaches the next line (src/lint.vue:24)
 #: specialVueFakeDummyForL10nScript.js:62
 msgid "Lint template string with a hint for itself"
 msgstr ""
 
-#. TRANSLATORS Lint hint that also reaches the next line </p> (src/lint.vue:25)
+#. TRANSLATORS Lint hint that also reaches the next line (src/lint.vue:25)
 #: specialVueFakeDummyForL10nScript.js:64
 msgid "Lint template string that gets the hint of the line above"
 msgstr ""
 
 #. TRANSLATORS src/lint.vue:26
+#. TRANSLATORS Lint hint that also reaches the equal string below (src/lint.vue:28)
 #: specialVueFakeDummyForL10nScript.js:66
 #: specialVueFakeDummyForL10nScript.js:70
 msgid "Lint template string used twice"
 msgstr ""
 
-#. TRANSLATORS Lint hint that stays on its line </p> (src/lint.vue:27)
+#. TRANSLATORS Lint hint that also reaches the equal string below (src/lint.vue:27)
 #: specialVueFakeDummyForL10nScript.js:68
 msgid "Lint template string between"
 msgstr ""
 
-#. TRANSLATORS Lint hint for the first of two lines </p> (src/lint.vue:29)
+#. TRANSLATORS Lint hint for the first of two lines (src/lint.vue:29)
 #: specialVueFakeDummyForL10nScript.js:72
 msgid "Lint template string before one with its own hint"
 msgstr ""
 
-#. TRANSLATORS Lint hint for the second of two lines </p> (src/lint.vue:30)
+#. TRANSLATORS Lint hint for the second of two lines (src/lint.vue:30)
 #: specialVueFakeDummyForL10nScript.js:74
 msgid "Lint template string with its own hint"
 msgstr ""
 
-#. TRANSLATORS src/lint.vue:32
+#. TRANSLATORS src/lint.vue:33
 #: specialVueFakeDummyForL10nScript.js:76
 msgid "Lint template call at the start of a line with a hint"
 msgstr ""
 
-#. TRANSLATORS Lint hint after a call at the start of a line </p> (src/lint.vue:34)
+#. TRANSLATORS Lint hint after a call at the start of a line (src/lint.vue:34)
 #: specialVueFakeDummyForL10nScript.js:78
 msgid "Lint template string after a call at the start of a line"
 msgstr ""
 
-#. TRANSLATORS src/lint.vue:36
+#. TRANSLATORS src/lint.vue:37
 #: specialVueFakeDummyForL10nScript.js:80
 msgid "Lint template attribute at the start of a line"
 msgstr ""
@@ -753,86 +755,351 @@ msgstr ""
 msgid "Lint template string after a hint on its line"
 msgstr ""
 
+#. TRANSLATORS src/lint.vue:40
+#: specialVueFakeDummyForL10nScript.js:84
+msgid "Lint first of two around a misspelled hint"
+msgstr ""
+
+#. TRANSLATORS Lint hint between two strings (src/lint.vue:41)
+#: specialVueFakeDummyForL10nScript.js:86
+msgid "Lint first of two around a hint"
+msgstr ""
+
+#. TRANSLATORS src/lint.vue:44
+#: specialVueFakeDummyForL10nScript.js:88
+msgid "Lint call at the start of a line"
+msgstr ""
+
+#. TRANSLATORS src/lint.vue:44
 #: specialVueFakeDummyForL10nScript.js:90
+msgid "Lint call after one at the start of a line"
+msgstr ""
+
+#. TRANSLATORS src/lint.vue:47
+#: specialVueFakeDummyForL10nScript.js:92
+msgid "Lint call after one in double quotes at the start of a line"
+msgstr ""
+
+#. TRANSLATORS src/lint.vue:40
+#: specialVueFakeDummyForL10nScript.js:94
+msgid "Lint second of two after a misspelled hint"
+msgstr ""
+
+#. TRANSLATORS src/lint.vue:41
+#: specialVueFakeDummyForL10nScript.js:96
+msgid "Lint second of two after a hint"
+msgstr ""
+
+#. TRANSLATORS src/lint.vue:47
+#: specialVueFakeDummyForL10nScript.js:98
+msgid "Lint call in double quotes at the start of a line"
+msgstr ""
+
+#: specialVueFakeDummyForL10nScript.js:106
 msgid "one string"
 msgid_plural "%n strings"
 msgstr[0] ""
 msgstr[1] ""
 
 #. TRANSLATORS VUE string with plain text (src/vue.vue:8)
-#: specialVueFakeDummyForL10nScript.js:99
+#: specialVueFakeDummyForL10nScript.js:115
 msgid "VUE String"
 msgstr ""
 
 #. TRANSLATORS VUE string with parameters (src/vue.vue:10)
-#: specialVueFakeDummyForL10nScript.js:101
+#: specialVueFakeDummyForL10nScript.js:117
 msgid "VUE String with inline {parameter}"
 msgstr ""
 
 #. TRANSLATORS VUE string with wrapped parameters (src/vue.vue:12)
-#: specialVueFakeDummyForL10nScript.js:103
+#: specialVueFakeDummyForL10nScript.js:119
 msgid "VUE String with wrapped {parameter}"
 msgstr ""
 
 #. TRANSLATORS VUE Fix for https://github.com/nextcloud/docker-ci/pull/663 - Part 1 (src/vue.vue:26)
-#: specialVueFakeDummyForL10nScript.js:105
+#: specialVueFakeDummyForL10nScript.js:121
 msgid "VUE String testing"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:105
+#. TRANSLATORS src/vue.vue:26
+#: specialVueFakeDummyForL10nScript.js:123
 msgid "VUE String not"
 msgstr ""
 
-#. TRANSLATORS src/vue.vue:31
-#: specialVueFakeDummyForL10nScript.js:107
+#. TRANSLATORS VUE first of two strings on a line (src/vue.vue:37)
+#: specialVueFakeDummyForL10nScript.js:125
+msgid "VUE Title on a line with two strings"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:37
+#: specialVueFakeDummyForL10nScript.js:127
+msgid "VUE Label on a line with two strings"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:39
+#: specialVueFakeDummyForL10nScript.js:129
+msgid "VUE joined parts"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:40
+#: specialVueFakeDummyForL10nScript.js:131
+msgid "VUE joined with a variable "
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:41
+#: specialVueFakeDummyForL10nScript.js:133
+msgid "VUE block comment between joined parts"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:42
+#: specialVueFakeDummyForL10nScript.js:135
+msgid "VUE line comment between joined parts"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:45
+#: specialVueFakeDummyForL10nScript.js:137
+msgid "VUE comments around the app ID"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:47
+#: specialVueFakeDummyForL10nScript.js:139
+msgid "VUE text before a call"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:47
+#: specialVueFakeDummyForL10nScript.js:141
+msgid "VUE call right after a comma"
+msgstr ""
+
+#. TRANSLATORS VUE hint after an empty singular (src/vue.vue:49)
+#: specialVueFakeDummyForL10nScript.js:143
+msgid "VUE string after an empty singular"
+msgstr ""
+
+#. TRANSLATORS VUE hint in a script comment (src/vue.vue:54)
+#: specialVueFakeDummyForL10nScript.js:145
+msgid "VUE Attribute with a script comment"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:55
+#: specialVueFakeDummyForL10nScript.js:147
+msgid ""
+"VUE long text with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words with many words with many words with many words with many "
+"words with many words with many words with many words with many words with "
+"many words with many words with many words with many words with many words "
+"with many words"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:56
+#: specialVueFakeDummyForL10nScript.js:149
+msgid "VUE String after a long text"
+msgstr ""
+
+#. TRANSLATORS VUE hint above the first of two equal calls (src/vue.vue:59)
+#. TRANSLATORS VUE hint above the second of two equal calls (src/vue.vue:61)
+#: specialVueFakeDummyForL10nScript.js:151
+#: specialVueFakeDummyForL10nScript.js:153
+msgid "VUE Equal call"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:63
+#: specialVueFakeDummyForL10nScript.js:155
 msgid "test"
 msgstr ""
 
 #. TRANSLATORS VUE Fix for https://github.com/nextcloud/docker-ci/pull/663 - Part 2 (src/vue.vue:29)
-#: specialVueFakeDummyForL10nScript.js:109
+#: specialVueFakeDummyForL10nScript.js:157
 msgid "VUE String with followup double quotes"
 msgstr ""
 
+#. TRANSLATORS VUE string in double quotes with an app ID in single quotes (src/vue.vue:32)
+#: specialVueFakeDummyForL10nScript.js:159
+msgid "VUE You've got mixed quotes"
+msgstr ""
+
+#. TRANSLATORS src/vue.vue:33
+#: specialVueFakeDummyForL10nScript.js:161
+msgid "VUE A \"quoted\" word"
+msgstr ""
+
 #. TRANSLATORS VUE plural with plain text (src/vue.vue:17)
-#: specialVueFakeDummyForL10nScript.js:111
+#: specialVueFakeDummyForL10nScript.js:163
 msgid "VUE %n Plural"
 msgid_plural "VUE %n Plurals"
 msgstr[0] ""
 msgstr[1] ""
 
+#. TRANSLATORS VUE plural with parameters (src/vue.vue:19)
+#: specialVueFakeDummyForL10nScript.js:165
+msgid "VUE %n Plural with %s"
+msgid_plural "VUE %n Plurals with %s"
+msgstr[0] ""
+msgstr[1] ""
+
 #. TRANSLATORS VUE plural with wrapped parameters (src/vue.vue:21)
-#: specialVueFakeDummyForL10nScript.js:115
+#: specialVueFakeDummyForL10nScript.js:167
 msgid "VUE %n Plural with wrapped %s"
 msgid_plural "VUE %n Plurals with wrapped %s"
 msgstr[0] ""
 msgstr[1] ""
 
-#. TRANSLATORS src/vue.vue:32
-#: specialVueFakeDummyForL10nScript.js:117
+#. TRANSLATORS src/vue.vue:46
+#: specialVueFakeDummyForL10nScript.js:169
+msgid "VUE %n comment before the plural"
+msgid_plural "VUE %n comments before the plural"
+msgstr[0] ""
+msgstr[1] ""
+
+#. TRANSLATORS src/vue.vue:51
+#: specialVueFakeDummyForL10nScript.js:171
+msgid "%n VUE singular in single quotes"
+msgid_plural "%n VUE plurals in double quotes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. TRANSLATORS src/vue.vue:64
+#: specialVueFakeDummyForL10nScript.js:173
 msgid "one test"
 msgid_plural "%n tests"
 msgstr[0] ""
 msgstr[1] ""
 
-#: specialVueFakeDummyForL10nScript.js:119
+#. TRANSLATORS src/vue.vue:34
+#: specialVueFakeDummyForL10nScript.js:175
+msgid "VUE %n file with mixed quotes"
+msgid_plural "VUE %n files with mixed quotes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: specialVueFakeDummyForL10nScript.js:177
 msgid "String in \"setup\" script section"
 msgstr ""
 
-#: specialVueFakeDummyForL10nScript.js:126
+#: specialVueFakeDummyForL10nScript.js:184
 msgid "String in non-setup script section"
 msgstr ""
 
 #. TRANSLATORS src/zz-vue-setup.vue:7
-#: specialVueFakeDummyForL10nScript.js:132
+#: specialVueFakeDummyForL10nScript.js:190
 msgid "String in template part"
 msgstr ""
-
-#. TRANSLATORS VUE plural with parameters (src/vue.vue:19)
-#: specialVueFakeDummyForL10nScript.js:113
-msgid "VUE %n Plural with %s"
-msgid_plural "VUE %n Plurals with %s"
-msgstr[0] ""
-msgstr[1] ""
 
 #: src/dangling-a.js:6
 msgid "JS string before a dangling hint"
